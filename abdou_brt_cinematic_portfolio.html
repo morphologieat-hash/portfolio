@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100906">
+<title>Abdou BRT — Photographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100906;--panel:#1b100b;--cream:#f5eee4;--muted:#b9a99d;--orange:#f36b2b;--line:rgba(245,238,228,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1440px,92%);margin:auto}.top{padding:18px 0 0}.hero{position:relative;min-height:690px;border-radius:24px;overflow:hidden;background:linear-gradient(90deg,rgba(24,9,3,.94) 0%,rgba(24,9,3,.55) 40%,rgba(24,9,3,.08) 100%),linear-gradient(0deg,rgba(12,6,3,.3),transparent 45%),url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=2200&q=90') center 38%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 76% 45%,rgba(255,111,36,.48),transparent 48%);mix-blend-mode:screen;pointer-events:none}
+.nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:24px 34px}.brand{font:800 22px Manrope;letter-spacing:-1.5px}.brand span{color:var(--orange)}.menu{display:flex;gap:6px;padding:6px;background:rgba(16,9,6,.48);border:1px solid rgba(255,255,255,.15);border-radius:30px;backdrop-filter:blur(12px)}.menu a{font-size:11px;color:#ddd0c6;padding:10px 15px;border-radius:22px}.menu a:first-child{background:var(--cream);color:#170d08}.nav-cta,.pill{display:inline-flex;align-items:center;gap:15px;border-radius:30px;padding:9px 10px 9px 18px;background:var(--orange);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:white}.nav-cta b,.pill b{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:#160b06;font-size:15px}
+.hero-content{position:relative;z-index:1;min-height:565px;padding:62px 34px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.eyebrow{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#e8c7b2;border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:7px 12px;margin-bottom:22px}.hero h1{font:300 clamp(64px,9.3vw,138px)/.83 Manrope;letter-spacing:-.095em;text-transform:uppercase;margin:0;max-width:790px}.hero h1 em{font-style:normal;color:var(--orange)}.hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;width:100%;margin-top:54px}.stats{display:flex;gap:10px}.stat{width:150px;min-height:92px;padding:15px 17px;border-radius:15px;background:var(--cream);color:#1a100b}.stat:nth-child(2){background:rgba(255,255,255,.13);color:var(--cream);backdrop-filter:blur(8px)}.stat strong{display:block;font:500 30px Manrope;letter-spacing:-.06em}.stat small{font-size:9px;color:inherit;opacity:.72}.intro{max-width:330px;font-size:12px;line-height:1.65;color:#e7d8ce}.actions{display:flex;gap:10px;margin-top:16px}.pill.light{background:var(--cream);color:#160b06}.pill.ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
+.trust{display:flex;align-items:center;justify-content:space-between;padding:30px 5px 80px;color:#87786e;font-size:12px}.trust strong{font:500 15px Manrope;color:#a99b90;letter-spacing:-.04em}
+section{padding:30px 0 100px}.section-head{display:grid;grid-template-columns:1fr 3fr;gap:35px;align-items:start;margin-bottom:35px}.tag{font-size:9px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);border-radius:30px;padding:7px 12px;display:inline-block;color:#d9b9a5}.section-head h2{font:300 clamp(38px,6vw,76px)/.98 Manrope;letter-spacing:-.075em;text-transform:uppercase;margin:0}.section-head h2 em{font-style:normal;color:var(--orange)}.about-grid{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:16px;align-items:stretch}.photo{min-height:340px;border-radius:18px;background-size:cover;background-position:center;position:relative;overflow:hidden}.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,5,3,.45),transparent 55%)}.photo.one{background-image:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85')}.photo.two{background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85')}.about-copy{padding:10px 8px 10px 12px}.about-copy p{font-size:14px;line-height:1.75;color:#c5b7ad;margin:0 0 20px}.about-copy .sub{font-size:10px;color:#89796e;max-width:360px}.mini-card{border-radius:17px;background:var(--cream);color:#1a100b;padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:150px}.mini-card strong{font:500 44px Manrope;letter-spacing:-.08em}.mini-card span{font-size:10px;color:#75665c}.mini-card.orange{background:linear-gradient(130deg,#f68a3d,#dc4c1b);color:white}.mini-card.orange span{color:#fff;opacity:.8}.about-side{display:grid;grid-template-columns:1fr 1fr;gap:12px;grid-column:2/4}
+.work{padding-top:20px}.work-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.work-card{position:relative;min-height:420px;border-radius:18px;overflow:hidden;background:#2b170d}.work-card img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .7s}.work-card:hover img{transform:scale(1.045)}.work-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,5,3,.85),transparent 65%)}.work-label{position:absolute;z-index:1;left:25px;right:25px;bottom:22px;display:flex;align-items:end;justify-content:space-between}.work-label small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#f0c5a8}.work-label h3{font:400 34px Manrope;letter-spacing:-.06em;margin:7px 0 0}.arrow{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:#160b06;font-size:20px}
+.work-stack{display:grid;grid-template-rows:1fr 1fr;gap:16px}.work-stack .work-card{min-height:202px}.work-stack .work-label h3{font-size:26px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.category{padding:22px;border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:space-between;transition:.25s}.category:hover{background:var(--orange);border-color:var(--orange)}.category span{font:400 22px Manrope;letter-spacing:-.05em}.category small{font-size:9px;color:#a8988d}
+.contact{padding:35px 0 80px}.contact-box{border-radius:22px;padding:clamp(28px,6vw,70px);background:linear-gradient(115deg,rgba(16,8,4,.9),rgba(16,8,4,.28)),url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:flex-end;justify-content:space-between;gap:25px;min-height:320px}.contact h2{font:300 clamp(42px,7vw,84px)/.95 Manrope;letter-spacing:-.08em;text-transform:uppercase;margin:18px 0 0}.contact h2 em{font-style:normal;color:var(--orange)}footer{border-top:1px solid var(--line);padding:24px 0 35px;display:flex;justify-content:space-between;gap:20px;color:#96877d;font-size:10px}
+@media(max-width:800px){.hero{min-height:720px}.nav{padding:18px}.menu{display:none}.hero-content{padding:55px 22px 24px;min-height:620px;justify-content:flex-end}.hero h1{font-size:clamp(58px,14vw,100px)}.hero-bottom{display:block;margin-top:35px}.stats{margin-bottom:20px}.stat{width:50%;}.intro{max-width:450px}.trust{padding:24px 5px 60px;flex-wrap:wrap;gap:18px}.section-head{grid-template-columns:1fr;gap:20px}.about-grid{grid-template-columns:1fr 1fr}.photo.one{grid-column:1/3;min-height:280px}.about-copy{grid-column:1/3;grid-row:2}.about-side{grid-column:1/3}.work-grid{grid-template-columns:1fr}.work-card{min-height:360px}.work-stack{grid-template-columns:1fr 1fr;grid-template-rows:auto}.work-stack .work-card{min-height:220px}.categories{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column;min-height:350px}footer{flex-direction:column}}
+@media(max-width:480px){.wrap{width:94%}.hero{border-radius:16px;min-height:680px}.nav-cta{font-size:9px}.hero-content{padding-left:18px;padding-right:18px}.hero h1{font-size:15vw}.stat{min-height:82px;padding:12px}.stat strong{font-size:26px}.trust strong{font-size:12px}.about-grid{grid-template-columns:1fr}.photo.one,.about-copy,.about-side{grid-column:1}.photo.one{grid-column:1;min-height:300px}.about-side{grid-template-columns:1fr 1fr}.work-card{min-height:300px}.work-stack{grid-template-columns:1fr}.work-stack .work-card{min-height:250px}.section-head h2{font-size:42px}}
+</style>
+</head>
+<body>
+<div class="wrap top">
+<header class="hero" id="home">
+  <nav class="nav">
+    <a class="brand" href="#home">ABDOU<span>.</span></a>
+    <div class="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#work">Portfolio</a><a href="#categories">Categories</a><a href="#contact">Contact</a></div>
+    <a class="nav-cta" href="#contact">LET'S TALK <b>↗</b></a>
+  </nav>
+  <div class="hero-content">
+    <span class="eyebrow">PHOTOGRAPHER · MOROCCO</span>
+    <h1>FRAMES<br>THAT<br><em>FEEL.</em></h1>
+    <div class="hero-bottom">
+      <div class="stats">
+        <div class="stat"><strong>03</strong><small>Photography disciplines</small></div>
+        <div class="stat"><strong>∞</strong><small>Stories to capture</small></div>
+      </div>
+      <div class="intro">I capture people, places and fleeting moments — shaping light, atmosphere and emotion into timeless photographs.
+        <div class="actions"><a class="pill light" href="#work">EXPLORE WORK <b>↗</b></a><a class="pill ghost" href="#about">ABOUT ME <b>↗</b></a></div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="trust"><span>BASED IN MOROCCO<br>AVAILABLE FOR SELECT PROJECTS</span><strong>PORTRAIT</strong><strong>STREET</strong><strong>LANDSCAPE</strong><strong>ABDOU BRT</strong></div>
+
+<section id="about">
+  <div class="section-head"><div><span class="tag">01 / ABOUT ME</span></div><h2>I FIND BEAUTY<br>IN THE <em>UNEXPECTED.</em></h2></div>
+  <div class="about-grid">
+    <div class="photo one"></div>
+    <div class="about-copy"><p>Photography is more than documenting what I see. It is about noticing the quiet details, the contrast between light and shadow, and the emotion hidden inside an ordinary moment.</p><p class="sub">A personal visual practice built around honest portraits, urban stories and cinematic landscapes.</p><a class="pill light" href="#contact">WORK WITH ME <b>↗</b></a></div>
+    <div class="about-side"><div class="mini-card"><strong>01</strong><span>PEOPLE · PORTRAIT STORIES</span></div><div class="mini-card orange"><strong>02</strong><span>PLACES · STREET & LANDSCAPE</span></div></div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="section-head"><div><span class="tag">02 / SELECTED WORK</span></div><h2>REAL MOMENTS.<br><em>STRONG STORIES.</em></h2></div>
+  <div class="work-grid">
+    <a class="work-card" href="#categories"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=90" alt="Portrait photography"><div class="work-label"><div><small>01 / PORTRAIT</small><h3>Human stories</h3></div><span class="arrow">↗</span></div></a>
+    <div class="work-stack">
+      <a class="work-card" href="#categories"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=90" alt="Landscape photography"><div class="work-label"><div><small>02 / LANDSCAPE</small><h3>Beyond the horizon</h3></div><span class="arrow">↗</span></div></a>
+      <a class="work-card" href="#categories"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=90" alt="Street photography" onerror="this.src='https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=90'"><div class="work-label"><div><small>03 / STREET</small><h3>City in motion</h3></div><span class="arrow">↗</span></div></a>
+    </div>
+  </div>
+  <div class="categories" id="categories"><a class="category" href="#contact"><span>Portrait</span><small>01 — VIEW SERIES ↗</small></a><a class="category" href="#contact"><span>Street Photography</span><small>02 — VIEW SERIES ↗</small></a><a class="category" href="#contact"><span>Landscape</span><small>03 — VIEW SERIES ↗</small></a></div>
+</section>
+
+<section class="contact" id="contact"><div class="contact-box"><div><span class="tag">03 / LET'S CREATE</span><h2>HAVE A STORY<br>TO <em>TELL?</em></h2></div><a class="pill light" href="mailto:your-email@example.com">GET IN TOUCH <b>↗</b></a></div></section>
+<footer><span>© 2026 ABDOU BRT — PHOTOGRAPHY</span><span>PORTRAIT · STREET · LANDSCAPE</span><a href="#home">BACK TO TOP ↑</a></footer>
+</div>
+</body>
+</html>
